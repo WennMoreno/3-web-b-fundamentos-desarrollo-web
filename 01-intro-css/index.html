@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Introducción a CSS</title>
+    <!-- Forma 3: más efectiva -->
+    <link rel="stylesheet" href="./style.css" />
+    <!-- Forma 1: CSS interno -->
+    <style>
+      h1 {
+        background-color: blanchedalmond;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Forma 2: CSS Inline -->
+    <p>Forma 2: CSS Inline</p>
+    <h1 style="color: black">Hola CSS</h1>
+    <!-- Utilizando clases -->
+    <p>Utilizando clases</p>
+    <h1 class="bg-aqua color-tomato">Hola CSS</h1>
+    <h1 class="bg-aqua color-white">Hola CSS</h1>
+    <!-- utilizando id -->
+    <p>Utilizando id + section</p>
+    <section id="destacado">
+      <h1 class="bg-aqua color-tomato">Hola CSS</h1>
+      <h1 class="bg-aqua color-white">Hola CSS</h1>
+    </section>
+
+    <!-- Estructura para selector avanzado -->
+    <form class="form-registro">
+      <div class="datos-persona">
+        <label for="nombre">Nombre:</label>
+        <input type="text" class="input-nombre" />
+      </div>
+      <div class="datos-persona">
+        <label for="nombre">Apellido:</label>
+        <input type="text" class="input-nombre" />
+      </div>
+    </form>
+
+    <form class="form-registro">
+      <div class="datos-mascota">
+        <label for="nombre">Nombre:</label>
+        <input type="text" class="input-nombre" />
+      </div>
+    </form>
+
+    <br />
+    <hr />
+    <br />
+    <p>Ejemplo de display por naturaleza: INLINE</p>
+    <button>click</button>
+    <button>click</button>
+    <button>click</button>
+    <button>click</button>
+    <button>click</button>
+
+    <p>Ejemplo de desplay por naturaleza: BLOCK</p>
+    <p>Hola</p>
+    <p>Hola</p>
+    <p>Hola</p>
+    <p>Hola</p>
+  </body>
+</html>
