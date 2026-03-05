@@ -1,0 +1,69 @@
+
+body{
+    background-color: rgb(38, 45, 45);
+    color: white;
+}
+
+.p{
+    color: palevioletred;
+}
+
+p{
+    color: greenyellow !important;
+}
+
+
+#miParrafo{
+    font-family: "Caprasimo", system-ui;
+    color: blueviolet;
+     font-weight: 400;
+  font-style: normal;
+
+}
+
+.titulo{
+    font-family: "Delius", system-ui;
+    font-size: 2rem;
+    font-weight: 100;
+    font-style: bold;
+    text-align: center;
+    color: antiquewhite;
+}
+/* Ejemplo position */
+/* parent es el padre y los elementos del parent son los hijos */
+.parent{
+    background-color: rgb(150, 135, 117);
+    width: 400px;
+    height: 300px;
+    border: 5px solid white;
+    border-radius: 15px;
+    position: sticky;
+    top: 0;
+
+}
+/* ejemplo del hijos */
+.parent h1{
+    position: absolute;
+    font-size: 4.5rem;
+    left: 20%;
+    bottom: 80px;
+    z-index: 2;
+}
+.parent img{
+    position: absolute;
+}
+
+.orange{
+    right: 0;
+    top: -30%;
+    right: -15%;
+    width: 300px;
+    z-index: 1;
+    transform: rotate(-32deg);
+}
+.leaf{
+    bottom: 18%;
+    left: -3%;
+    z-index: 3;
+    transform: rotate(-70deg);
+}
