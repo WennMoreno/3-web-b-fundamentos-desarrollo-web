@@ -1,0 +1,72 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body{
+    background-color: darkslategray;
+    color: black;
+}
+
+
+
+.titulo{
+    font-family: "Pacifico", system-ui;
+    font-size: 2rem;
+    font-weight: 100;
+    font-style: normal;
+    text-align: center;
+}
+
+p{
+    background-color: turquoise;
+    text-align: center;
+}
+
+.btn-box{
+    text-align: center;
+    
+}
+
+button{
+    text-align: center;
+    padding: 20px 50px;
+    border-radius: 15px 0 0 0;
+    border: none;
+}
+
+#portada{
+    text-align: center;
+    margin-top: 20px;
+}
+
+#portada img{
+    border: 25px solid black;
+    padding: 8px;
+    background-color: white;
+    width: 200px;
+}  
+
+/* card styles */
+.user-card{
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    margin: 20px auto;
+    text-align: center;
+}
+
+.user-card-info img{
+    border-radius: 50px;
+}
+
+a.btn-link{
+    display:block;
+    background: gray;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+}
